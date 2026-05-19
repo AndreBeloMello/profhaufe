@@ -64,8 +64,8 @@ export default function Home() {
       title: 'Gestão de TCC',
       subtitle: 'Projeto exemplo',
       description: 'Acompanhamento de etapas, entregas, orientação e banca.',
-      icon: 'clipboard-text',
-      progress: 0.92,
+      icon: 'cube',
+      progress: 0.02,
     },
   ];
 
@@ -130,16 +130,15 @@ export default function Home() {
           <View style={styles.heroHeader}>
             <View style={styles.heroTextBlock}>
               <Text variant="headlineMedium" style={styles.heroTitle}>
-                Prof. Haufe
+                andre e leticia
               </Text>
 
               <Text variant="bodyLarge" style={styles.heroSubtitle}>
-                Exemplos de uso: cards, métricas, listas, busca, modal,
-                snackbar, menu e muito mais.
+               Não entendo muita coisa mas estamos tentando acompanhar
               </Text>
             </View>
 
-            <Avatar.Icon size={72} icon="school" style={styles.heroAvatar} />
+            <Avatar.Icon size={72} icon="pencil" style={styles.heroAvatar} />
           </View>
 
           <View style={styles.heroChips}>
@@ -176,7 +175,7 @@ export default function Home() {
           <Card style={styles.metricCard} mode="contained">
             <Card.Content>
               <Text variant="titleLarge" style={styles.metricNumber}>
-                12
+                0
               </Text>
               <Text variant="bodyMedium">Componentes usados</Text>
             </Card.Content>
@@ -194,7 +193,7 @@ export default function Home() {
           <Card style={styles.metricCard} mode="contained">
             <Card.Content>
               <Text variant="titleLarge" style={styles.metricNumber}>
-                95%
+                10%
               </Text>
               <Text variant="bodyMedium">Base pronta</Text>
             </Card.Content>

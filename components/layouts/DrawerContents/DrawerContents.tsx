@@ -26,13 +26,13 @@ const menuItems: DrawerMenuItem[] = [
   {
     title: 'Início',
     description: 'Dashboard com cards, métricas e exemplos',
-    icon: 'home-outline',
+    icon: 'account-circle-outline',
     pathname: '(main)/(tabs)/home',
   },
   {
     title: 'Perfil',
     description: 'Área de perfil do usuário',
-    icon: 'account-circle-outline',
+    icon: 'home-outline',
     pathname: '(main)/(tabs)/profile',
   },
   {
@@ -204,7 +204,7 @@ export default function DrawerContents({ navigation }: DrawerContentsProps) {
 
             <View style={styles.summaryText}>
               <Text variant="bodyMedium" style={{ color: textColor }}>
-                Componentes prontos para reaproveitar
+                Componentes prontos para serem reutilizados
               </Text>
               <Text variant="bodySmall" style={{ color: mutedColor }}>
                 Cards, filtros, modal, snackbar e navegação

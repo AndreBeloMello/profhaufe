@@ -36,7 +36,7 @@ export default function Profile() {
   const { isDark } = useColorScheme();
   return (
     <View style={[styles.root, isDark && { backgroundColor: colors.blackGray }]}>
-      <Text style={[styles.title, isDark && { color: colors.gray }]}>Perfil</Text>
+      <Text style={[styles.title, isDark && { color: colors.gray }]}>aqui demonstraremos a nossa habilidade no react native</Text>
       <Button
         title="Ir para Detalhes"
         titleStyle={[styles.buttonTitle, isDark && { color: colors.blackGray }]}
